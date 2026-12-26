@@ -86,7 +86,7 @@ class MainActivity : AppCompatActivity() {
         when (keyCode) {
             KeyEvent.KEYCODE_MENU,
             KeyEvent.KEYCODE_INFO,
-            KeyEvent.KEYCODE_MEDIA_ASPECT_RATIO,
+            KeyEvent.KEYCODE_TV_ZOOM_MODE,
             KeyEvent.KEYCODE_DPAD_CENTER,
             KeyEvent.KEYCODE_ENTER -> {
                 toggleStretchFromUi()
