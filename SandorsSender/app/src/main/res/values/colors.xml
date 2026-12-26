@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="obsidian">#060913</color>
+    <color name="obsidian_2">#0E1424</color>
+    <color name="obsidian_3">#151E33</color>
+    <color name="ink">#F5EFE2</color>
+    <color name="muted">#9AA5BC</color>
+    <color name="line">#283652</color>
+    <color name="red">#FF334B</color>
+    <color name="blue">#3B8BFF</color>
+    <color name="yellow">#F2C864</color>
+</resources>

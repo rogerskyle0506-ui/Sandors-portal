@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sandors Receiver</string>
+    <string name="brand">SANDORS MIRRORCAST</string>
+    <string name="idle_title">Waiting for a Pixel</string>
+    <string name="idle_body">On this Wi-Fi as %1$s. Pair from the Sandors tile on your Pixel 10.</string>
+    <string name="armed_title">Paired</string>
+    <string name="armed_body">Approve screen capture on your Pixel 10. Picture appears here automatically.</string>
+    <string name="pin_label">ENTER THIS CODE ON YOUR PIXEL</string>
+    <string name="pin_hint">Expires when this screen closes · 3 attempts</string>
+    <string name="live_chip">Sandors · Live</string>
+    <string name="paused_chip">Sandors · Paused</string>
+    <string name="channel_name">Receiver</string>
+    <string name="notif_listening">Listening for a Pixel</string>
+    <string name="notif_pairing">Pairing — code is on the TV</string>
+    <string name="notif_armed">Paired — waiting for video</string>
+    <string name="notif_casting">Receiving a cast</string>
+    <string name="scale_fit">Aspect: Fit</string>
+    <string name="scale_stretch">Aspect: Stretch (TV)</string>
+    <string name="scale_hint">Press OK or Menu on your Fire TV remote to toggle Fit / Stretch</string>
+    <string name="hero_desc">Sandors Mirrorcast Emblem</string>
+</resources>
